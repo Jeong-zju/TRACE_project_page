@@ -252,11 +252,31 @@ button {
   min-height: 40px;
   align-items: center;
   justify-content: center;
+  gap: 8px;
   border: 1px solid currentColor;
   border-radius: 8px;
   padding: 0 14px;
   font-size: 14px;
   font-weight: 700;
+}
+
+.resource-link svg {
+  width: 17px;
+  height: 17px;
+  flex: 0 0 auto;
+}
+
+.resource-link .icon-outline {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.resource-link .icon-fill {
+  fill: currentColor;
+  stroke: none;
 }
 
 .header-action {
@@ -1746,6 +1766,10 @@ h3 {
   .header-action {
     padding-right: 10px;
     padding-left: 10px;
+  }
+
+  .header-action.resource-link span {
+    display: none;
   }
 
   .hero {
